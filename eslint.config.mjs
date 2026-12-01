@@ -15,7 +15,7 @@ import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
 /** Import aliases (tsconfig `paths`), used instead of `../`. */
-const ALIASES = ['Components', 'Content', 'Hooks', 'Styles', 'Test'];
+const ALIASES = ['Components', 'Content', 'Hooks', 'Styles', 'Test', 'Utils'];
 const aliasPattern = `^(${ALIASES.join('|')})/`;
 
 export default tseslint.config(
@@ -77,7 +77,7 @@ export default tseslint.config(
 			'check-file/filename-naming-convention': [
 				'error',
 				{
-					'src/{content,hooks,styles,test}/**/*.{ts,tsx}': 'CAMEL_CASE',
+					'src/{content,hooks,styles,test,utils}/**/*.{ts,tsx}': 'CAMEL_CASE',
 					'src/components/**/*.tsx': 'PASCAL_CASE',
 				},
 				{ ignoreMiddleExtensions: true },

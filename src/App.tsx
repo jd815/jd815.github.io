@@ -1,6 +1,7 @@
 import { Contact } from 'Components/Contact/Contact';
 import { Education } from 'Components/Education/Education';
 import { Experience } from 'Components/Experience/Experience';
+import { GameLauncher } from 'Components/GameLauncher/GameLauncher';
 import { Header } from 'Components/Header/Header';
 import { Hero } from 'Components/Hero/Hero';
 import { Projects } from 'Components/Projects/Projects';
@@ -32,5 +33,6 @@ export const App = () => (
 				© {YEAR} {cv.name}. Built with React and TypeScript.
 			</Container>
 		</S.Footer>
+		<GameLauncher />
 	</>
 );

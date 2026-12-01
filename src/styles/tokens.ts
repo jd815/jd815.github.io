@@ -6,6 +6,11 @@ export const colors = {
 	accent: 'var(--color-accent)',
 	background: 'var(--color-background)',
 	border: 'var(--color-border)',
+	bug: 'var(--color-bug)',
+	danger: 'var(--color-danger)',
+	editor: 'var(--color-editor)',
+	editorGutter: 'var(--color-editor-gutter)',
+	editorText: 'var(--color-editor-text)',
 	muted: 'var(--color-muted)',
 	onAccent: 'var(--color-on-accent)',
 	skillDaily: 'var(--color-skill-daily)',
@@ -41,7 +46,18 @@ export const fontSize = {
 	tiny: '0.8rem',
 } as const;
 
-export const layout = { controlSize: '36px', headerHeight: '56px', maxContentWidth: '896px' } as const;
+export const layout = {
+	bugSize: '32px',
+	codeLineHeight: '40px',
+	controlSize: '36px',
+	dialogWidth: '680px',
+	headerHeight: '56px',
+	maxContentWidth: '896px',
+} as const;
+
+export const fontFamily = {
+	code: "ui-monospace, 'SF Mono', Menlo, Consolas, monospace",
+} as const;
 
 /** Two-column layouts start here. */
 export const WIDE_SCREEN = '@media (min-width: 640px)';

@@ -27,7 +27,8 @@
       "Content/*": ["./src/content/*"],
       "Hooks/*": ["./src/hooks/*"],
       "Styles/*": ["./src/styles/*"],
-      "Test/*": ["./src/test/*"]
+      "Test/*": ["./src/test/*"],
+      "Utils/*": ["./src/utils/*"]
     }
   },
   "include": ["src"]

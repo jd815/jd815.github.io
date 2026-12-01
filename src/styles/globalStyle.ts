@@ -7,6 +7,11 @@ export const GlobalStyle = createGlobalStyle`
 		--color-accent: #1f5fbf;
 		--color-background: #fbfbfa;
 		--color-border: #e3e5ea;
+		--color-bug: #c2410c;
+		--color-danger: #b42318;
+		--color-editor: #1e2230;
+		--color-editor-gutter: #6b7387;
+		--color-editor-text: #d7dbe6;
 		--color-muted: #5b6270;
 		--color-on-accent: #ffffff;
 		--color-skill-daily: #1f5fbf;
@@ -22,6 +27,11 @@ export const GlobalStyle = createGlobalStyle`
 		--color-accent: #7aa7f0;
 		--color-background: #11141a;
 		--color-border: #272c36;
+		--color-bug: #fb923c;
+		--color-danger: #f97066;
+		--color-editor: #0b0d12;
+		--color-editor-gutter: #5d6475;
+		--color-editor-text: #d7dbe6;
 		--color-muted: #9aa1ae;
 		--color-on-accent: #0c1018;
 		--color-skill-daily: #7aa7f0;

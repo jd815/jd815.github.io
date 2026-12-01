@@ -14,6 +14,17 @@ beforeAll(() => {
 	});
 });
 
+// jsdom does not implement modal dialogs. A minimal stand-in: open, close and the close event.
+beforeAll(() => {
+	HTMLDialogElement.prototype.showModal = function showModal(this: HTMLDialogElement) {
+		this.open = true;
+	};
+	HTMLDialogElement.prototype.close = function close(this: HTMLDialogElement) {
+		this.open = false;
+		this.dispatchEvent(new Event('close'));
+	};
+});
+
 afterEach(() => {
 	cleanup();
 	window.localStorage.clear();
